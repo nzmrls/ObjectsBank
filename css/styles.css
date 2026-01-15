@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b2a44;
+    color: white;
+}
+
+.container {
+    width: 700px;
+    margin: 50px auto;
+}
+
+.logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+h2 span {
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    text-align: left;
+    border-bottom: 1px solid #ffffff55;
+    padding-bottom: 10px;
+}
+
+td {
+    padding: 10px 0;
+}
+
+.credit {
+    color: white;
+}
+
+.overdrawn {
+    color: orange;
+}
+
+footer {
+    text-align: center;
+}
